@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  🎓 Computer Science · Aristotle University of Thessaloniki &nbsp;·&nbsp; 📍 Thessaloniki, Greece
+  🎓 Computer Science Graduate · Aristotle University of Thessaloniki &nbsp;·&nbsp; 📍 Thessaloniki, Greece
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 ### 🛰️ About Me
 
-I'm a Computer Science student at the **Aristotle University of Thessaloniki** with a focus on **deep learning**, **robotics** and **space**. I'm interested in building models that understand their environment, make decisions and act on them, and I'm especially drawn to applying them to problems beyond Earth.
+I'm a Computer Science graduate of the **Aristotle University of Thessaloniki** with a focus on **deep learning**, **robotics** and **space**. I'm interested in building models that understand their environment, make decisions and act on them, and I'm especially drawn to applying them to problems beyond Earth.
 
 My main areas of interest:
 
